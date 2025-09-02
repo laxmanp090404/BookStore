@@ -108,7 +108,7 @@ const EditBook = () => {
     }, [id]);
 
     return (
-        <div className='flex justify-center min-h-screen bg-[url("")] bg-cover bg-no-repeat'>
+        <div className='flex justify-center min-h-screen  bg-cover bg-no-repeat'>
             <Toaster />
             <div className='m-10 h-fit bg-white border border-blue-200 p-6 rounded-lg md:text-xl md:w-[600px]'>
                 <form onSubmit={handleSubmit} className='flex flex-col space-y-4'>

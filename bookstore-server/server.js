@@ -1,6 +1,5 @@
 const express = require('express');
 const app = express();
-const mongoose  = require('mongoose')
 const morgan = require('morgan')
 const colors = require('colors')
 const cors = require('cors')
@@ -30,7 +29,7 @@ app.use(cartRoute)
 
 
 const PORT = process.env.PORT || 8000;
-console.log("mongo url :",process.env.MONGO_URL)
+// console.log("mongo url :",process.env.MONGO_URL)
 dbConnect();
 
 try {

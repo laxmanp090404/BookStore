@@ -7,7 +7,7 @@ const Signup = () => {
     const [username, setUsername] = useState('');
     const [email, setEmail] = useState('');
     const [password, setPassword] = useState('');
-    const [role,setRole] = useState("")
+    const [role,setRole] = useState("user")
     const [showPassword, setShowPassword] = useState(false);
     const navigate = useNavigate();
 

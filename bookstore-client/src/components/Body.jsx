@@ -52,16 +52,15 @@ const Body = () => {
     nav("/editbook/"+id);
   }
   useEffect(() => {
-    
-
-
-    const myPromise = fetchBooks();
-
-    toast.promise(myPromise, {
-      loading: 'Loading.....',
-      success: 'Fetched Books! Start Exploring!!',
-      error: (err) => `Error: ${err.message}`
-    });
+    const fetchBooksAsync = async () => {
+      try {
+        const fetchedData = await fetchBooks();
+        console.log("Fetchbooks results : ", fetchedData)
+      } catch (error) {
+        console.error(error);
+      }
+    };
+    fetchBooksAsync();
   }, []);
 
   useEffect(() => {

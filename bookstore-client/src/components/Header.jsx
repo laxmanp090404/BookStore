@@ -85,11 +85,14 @@ const Header = () => {
         </li>
       </Link>
       {role !== 'admin' && (
+         <div className='flex gap-2'>
+          
         <Link to={'/contact'}>
           <li className='flex flex-col gap-1 justify-center items-center border-b-4 border-transparent hover:border-blue-700 duration-150'>
             <span>Contact</span>
           </li>
         </Link>
+         </div>
       )}
     </nav>
   );
@@ -158,7 +161,7 @@ const Header = () => {
                     Add Book
                   </li>
                 )}
-                {role === "user"?(<li className='cursor-pointer px-3 py-3 hover:bg-[#0d172e] duration-300 ease-out w-full rounded-b-md'>Profile</li>):(<div></div>)}
+                {role === "user"?(<div><li className='cursor-pointer px-3 py-3 hover:bg-[#0d172e] duration-300 ease-out w-full rounded-b-md'>Profile</li><li onClick={()=>setShowMenu(false)} className='cursor-pointer px-3 py-3 hover:bg-[#0d172e] duration-300 ease-out w-full rounded-b-md'><Link to={'/cart'}>Cart</Link></li></div>):(<div></div>)}
                 <li className='md:hidden block px-2 py-3 hover:bg-[#0d172e] duration-300 ease-out w-full rounded-b-md'>{user.username ? user.username : 'User'}</li>
               </>
             ) : (
